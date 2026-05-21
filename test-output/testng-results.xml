@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="6" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-29T13:05:28 IST" name="Suite" finished-at="2026-04-29T13:08:23 IST" duration-ms="174158">
+    <groups>
+    </groups>
+    <test started-at="2026-04-29T13:05:28 IST" name="Google Search Test" finished-at="2026-04-29T13:08:23 IST" duration-ms="174158">
+      <class name="org.example.Google">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:org.example.Google@77fbd92c]" started-at="2026-04-29T13:05:29 IST" name="setUp" finished-at="2026-04-29T13:05:38 IST" duration-ms="9815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="countAndPrintLinks()[pri:1, instance:org.example.Google@77fbd92c]" started-at="2026-04-29T13:05:38 IST" name="countAndPrintLinks" finished-at="2026-04-29T13:05:39 IST" duration-ms="864" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- countAndPrintLinks -->
+        <test-method signature="googleSearchTest()[pri:2, instance:org.example.Google@77fbd92c]" started-at="2026-04-29T13:05:39 IST" name="googleSearchTest" finished-at="2026-04-29T13:05:41 IST" duration-ms="1846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- googleSearchTest -->
+        <test-method signature="clickGoogleSearch()[pri:3, instance:org.example.Google@77fbd92c]" started-at="2026-04-29T13:05:41 IST" name="clickGoogleSearch" finished-at="2026-04-29T13:05:42 IST" duration-ms="448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickGoogleSearch -->
+        <test-method signature="fetchAllResultsCount()[pri:4, instance:org.example.Google@77fbd92c]" started-at="2026-04-29T13:05:42 IST" name="fetchAllResultsCount" finished-at="2026-04-29T13:07:42 IST" duration-ms="120136" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element found by By.xpath: //div//span[contains(text(),'Tools')] to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div//span[contains(text(),'Tools')]"}.
+(tried for 120 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2484031\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61044}, goog:processID: 17036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61044/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ca1bba81f4b58ca6b6c29d1586172147]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.xpath: //div//span[contains(text(),'Tools')] to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div//span[contains(text(),'Tools')]"}.
+(tried for 120 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2484031\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61044}, goog:processID: 17036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61044/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ca1bba81f4b58ca6b6c29d1586172147
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at org.example.Google.fetchAllResultsCount(Google.java:86)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchAllResultsCount -->
+        <test-method signature="fetchNewsResultsCount()[pri:5, instance:org.example.Google@77fbd92c]" started-at="2026-04-29T13:07:42 IST" name="fetchNewsResultsCount" finished-at="2026-04-29T13:07:58 IST" duration-ms="16720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchNewsResultsCount -->
+        <test-method signature="captureImagesTab()[pri:6, instance:org.example.Google@77fbd92c]" started-at="2026-04-29T13:07:58 IST" name="captureImagesTab" finished-at="2026-04-29T13:08:07 IST" duration-ms="8191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureImagesTab -->
+        <test-method signature="fetchVideoResultsCount()[pri:7, instance:org.example.Google@77fbd92c]" started-at="2026-04-29T13:08:07 IST" name="fetchVideoResultsCount" finished-at="2026-04-29T13:08:15 IST" duration-ms="7861" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchVideoResultsCount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.example.Google@77fbd92c]" started-at="2026-04-29T13:08:15 IST" name="tearDown" finished-at="2026-04-29T13:08:23 IST" duration-ms="8059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.example.Google -->
+    </test> <!-- Google Search Test -->
+  </suite> <!-- Suite -->
+</testng-results>
